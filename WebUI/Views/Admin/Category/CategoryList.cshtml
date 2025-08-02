@@ -1,0 +1,33 @@
+@model IEnumerable<MyApp.Entities.Category>
+
+@{
+    ViewData["Title"] = "Kategori Listesi";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2>Kategori Listesi</h2>
+<a href="/Admin/AddCategory" class="btn btn-sm btn-warning">Kategori Ekle</a>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Adı</th>
+            <th>Durum</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var category in Model)
+        {
+            <tr>
+                <td>@category.Id</td>
+                <td>@category.Name</td>
+                <td>@(category.StateCode ? "Aktif" : "Pasif")</td>
+                <td>
+                    <a href="/Admin/EditCategory/@category.Id" class="btn btn-sm btn-warning">Güncelle</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table> 
+<button type="button" class="btn btn-secondary" onclick="window.history.back();">Back to List</button>

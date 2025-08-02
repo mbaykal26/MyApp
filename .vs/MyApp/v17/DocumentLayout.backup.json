@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\MyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\product\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\product\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|m:\\myapp\\dataaccess\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|m:\\myapp\\dataaccess\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|m:\\myapp\\dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\product\\sumpricebycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\product\\sumpricebycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\models\\categorytotalpriceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\models\\categorytotalpriceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\viewmodels\\productfilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\viewmodels\\productfilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\product\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\product\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FADE598-C072-414D-8A7F-27F1BAA9905E}|Entities\\Entities.csproj|m:\\myapp\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FADE598-C072-414D-8A7F-27F1BAA9905E}|Entities\\Entities.csproj|solutionrelative:entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|m:\\myapp\\webui\\views\\product\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88060722-A3B8-42C7-B6D4-F4ADEAE0B125}|WebUI\\WebUI.csproj|solutionrelative:webui\\views\\product\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|m:\\myapp\\dataaccess\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC03F62F-9AAE-46D3-8634-71F037E79A2F}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "M:\\MyApp\\DataAccess\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\AppDbContext.cs",
+              "ToolTip": "M:\\MyApp\\DataAccess\\AppDbContext.cs",
+              "RelativeToolTip": "DataAccess\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T13:15:31.081Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataAccess.csproj",
+              "DocumentMoniker": "M:\\MyApp\\DataAccess\\DataAccess.csproj",
+              "RelativeDocumentMoniker": "DataAccess\\DataAccess.csproj",
+              "ToolTip": "M:\\MyApp\\DataAccess\\DataAccess.csproj",
+              "RelativeToolTip": "DataAccess\\DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-22T10:49:12.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T08:15:47.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebUI\\Controllers\\ProductController.cs",
+              "ToolTip": "M:\\MyApp\\WebUI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebUI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:43:05.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\_ViewImports.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T08:17:11.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductFilterViewModel.cs",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\ViewModels\\ProductFilterViewModel.cs",
+              "RelativeDocumentMoniker": "WebUI\\ViewModels\\ProductFilterViewModel.cs",
+              "ToolTip": "M:\\MyApp\\WebUI\\ViewModels\\ProductFilterViewModel.cs",
+              "RelativeToolTip": "WebUI\\ViewModels\\ProductFilterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:42:05.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductList.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\Product\\ProductList.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\Product\\ProductList.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\Product\\ProductList.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\Product\\ProductList.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-21T14:06:28.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "M:\\MyApp\\DataAccess\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\CategoryRepository.cs",
+              "ToolTip": "M:\\MyApp\\DataAccess\\CategoryRepository.cs",
+              "RelativeToolTip": "DataAccess\\CategoryRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T12:05:54.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "M:\\MyApp\\DataAccess\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\ProductRepository.cs",
+              "ToolTip": "M:\\MyApp\\DataAccess\\ProductRepository.cs",
+              "RelativeToolTip": "DataAccess\\ProductRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:23:21.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SumPriceByCategory.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\Product\\SumPriceByCategory.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\Product\\SumPriceByCategory.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\Product\\SumPriceByCategory.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\Product\\SumPriceByCategory.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T08:56:33.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\_ViewStart.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T08:17:18.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryTotalPriceViewModel.cs",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Models\\CategoryTotalPriceViewModel.cs",
+              "RelativeDocumentMoniker": "WebUI\\Models\\CategoryTotalPriceViewModel.cs",
+              "ToolTip": "M:\\MyApp\\WebUI\\Models\\CategoryTotalPriceViewModel.cs",
+              "RelativeToolTip": "WebUI\\Models\\CategoryTotalPriceViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T08:53:00.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "M:\\MyApp\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Entities\\Product.cs",
+              "ToolTip": "M:\\MyApp\\Entities\\Product.cs",
+              "RelativeToolTip": "Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:33:49.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\Product\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\Product\\EditProduct.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\Product\\EditProduct.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\Product\\EditProduct.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-21T14:02:56.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "M:\\MyApp\\WebUI\\Views\\Product\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "WebUI\\Views\\Product\\CreateProduct.cshtml",
+              "ToolTip": "M:\\MyApp\\WebUI\\Views\\Product\\CreateProduct.cshtml",
+              "RelativeToolTip": "WebUI\\Views\\Product\\CreateProduct.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-21T13:42:59.975Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

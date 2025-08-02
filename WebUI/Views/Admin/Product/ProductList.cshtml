@@ -1,0 +1,110 @@
+﻿@model MyApp.WebUI.ViewModels.ProductFilterViewModel
+
+
+@{
+    ViewData["Title"] = "Ürün Listesi";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+@* <form method="get" asp-action="ProductList">
+    <label>Kategori:</label>
+    <select name="categoryId" class="form-control" onchange="this.form.submit()">
+        <option value="">Tüm Kategoriler</option>
+        @foreach (var category in Model.Categories)
+        {
+            <option value="@category.Id" selected="@(category.Id == Model.SelectedCategoryId ? "selected" : null)">
+                @category.Name
+            </option>
+
+        }
+    </select>
+</form> *@
+<div>
+<a class="btn btn-primary mb-3" href="/Admin/AddProduct">Yeni Ürün Ekle</a>
+<a class="btn btn-primary mb-3 text-center" href="/Admin/SumPriceByCategory">Rapor</a>
+</div>
+
+
+<select id="categorySelect" class="form-control">
+    <option value="">Tüm Kategoriler</option>
+    @foreach (var category in Model.Categories)
+    {
+        <option value="@category.Id" selected="@(category.Id == Model.SelectedCategoryId ? "selected" : null)">
+            @category.Name
+        </option>
+    }
+</select>
+
+<table class="table mt-3" id="productTable">
+    <thead>
+        <tr>
+            <th>Ürün Adı</th>
+            <th>Fiyat</th>
+            <th>Kategori</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody id="productTableBody">
+        @foreach (var product in Model.Products)
+        {
+            <tr>
+                <td>@product.Name</td>
+                <td>@product.Price</td>
+                <td>@product.Category?.Name</td>
+                 <td>
+                    <a href="/Admin/EditProduct/@product.Id" class="btn btn-sm btn-warning">Güncelle</a>
+                    @* <a href="/Product/DeleteProduct/@product.Id" class="btn btn-sm btn-danger"
+                       onclick="return confirm('Silinsin mi?');">Sil</a> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<button type="button" class="btn btn-secondary" onclick="window.history.back();">Back to List</button>
+
+@section Scripts {
+    <script src="@Url.Content("/lib/jquery/dist/jquery.min.js")"></script>
+
+    <script>
+        $(document).ready(function () {
+            $('#categorySelect').on('change', function () {
+                var selectedCategoryId = $(this).val();
+
+                $.ajax({
+                    url: '/Product/GetProductsByCategory',
+                    type: 'GET',
+                    data: { categoryId: selectedCategoryId },
+                    success: function (products) {
+                        var tbody = $('#productTableBody');
+                        tbody.empty();
+
+                    products.forEach(function (product) {
+                    var row = `<tr>
+                        <td>${product.name}</td>
+                        <td>${product.price}</td>
+                        <td>${product.categoryName ?? ''}</td>
+                        <td>
+                            <a href="/Product/EditProduct/${product.id}" class="btn btn-sm btn-warning">Güncelle</a>
+                       
+                        </td>
+                    </tr>`;
+                    tbody.append(row);
+                });
+
+                    },
+                    error: function () {
+                        alert('Ürünler yüklenirken hata oluştu.');
+                    }
+                });
+            });
+        });
+
+       
+
+
+    </script>
+}
+
+

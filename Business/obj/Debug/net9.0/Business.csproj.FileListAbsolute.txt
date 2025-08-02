@@ -1,0 +1,30 @@
+M:\MyApp\Business\bin\Debug\net9.0\Business.deps.json
+M:\MyApp\Business\bin\Debug\net9.0\Business.dll
+M:\MyApp\Business\bin\Debug\net9.0\Business.pdb
+M:\MyApp\Business\bin\Debug\net9.0\Entities.dll
+M:\MyApp\Business\bin\Debug\net9.0\Entities.pdb
+M:\MyApp\Business\obj\Debug\net9.0\Business.csproj.AssemblyReference.cache
+M:\MyApp\Business\obj\Debug\net9.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+M:\MyApp\Business\obj\Debug\net9.0\Business.AssemblyInfoInputs.cache
+M:\MyApp\Business\obj\Debug\net9.0\Business.AssemblyInfo.cs
+M:\MyApp\Business\obj\Debug\net9.0\Business.csproj.CoreCompileInputs.cache
+M:\MyApp\Business\obj\Debug\net9.0\Business.csproj.Up2Date
+M:\MyApp\Business\obj\Debug\net9.0\Business.dll
+M:\MyApp\Business\obj\Debug\net9.0\refint\Business.dll
+M:\MyApp\Business\obj\Debug\net9.0\Business.pdb
+M:\MyApp\Business\obj\Debug\net9.0\ref\Business.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\bin\Debug\net9.0\Business.deps.json
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\bin\Debug\net9.0\Business.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\bin\Debug\net9.0\Business.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\bin\Debug\net9.0\Entities.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\bin\Debug\net9.0\Entities.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.csproj.Up2Date
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\refint\Business.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\Business.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\Business\obj\Debug\net9.0\ref\Business.dll

@@ -1,0 +1,38 @@
+@model IEnumerable<MyApp.Entities.Brand>
+
+
+
+@{
+    ViewData["Title"] = "Marka Listesi";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2>Marka Listesi</h2>
+<a href="/Admin/AddBrand " class="btn btn-sm btn-warning">Marka Ekle</a>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Adı</th>
+            <th>Durum</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var brand in Model)
+        {
+            <tr>
+                <td>@brand.Id</td>
+                <td>@brand.Name</td>
+                <td>@(brand.StateCode ? "Aktif" : "Pasif")</td>
+                <td>
+                    <a href="/Admin/EditBrand/@brand.Id" class="btn btn-sm btn-warning">Güncelle</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<button type="button" class="btn btn-secondary" onclick="window.history.back();">Back to List</button>
+
+
+

@@ -1,0 +1,38 @@
+M:\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.deps.json
+M:\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.runtimeconfig.json
+M:\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.dll
+M:\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.pdb
+M:\MyApp\DataAccess\bin\Debug\net9.0\Entities.dll
+M:\MyApp\DataAccess\bin\Debug\net9.0\Entities.pdb
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.csproj.AssemblyReference.cache
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfoInputs.cache
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfo.cs
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.csproj.CoreCompileInputs.cache
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.csproj.Up2Date
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.dll
+M:\MyApp\DataAccess\obj\Debug\net9.0\refint\DataAccess.dll
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.pdb
+M:\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.genruntimeconfig.cache
+M:\MyApp\DataAccess\obj\Debug\net9.0\ref\DataAccess.dll
+M:\MyApp\DataAccess\bin\Debug\net9.0\Business.dll
+M:\MyApp\DataAccess\bin\Debug\net9.0\Business.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.deps.json
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.runtimeconfig.json
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\DataAccess.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\Business.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\Entities.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\Business.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\bin\Debug\net9.0\Entities.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.csproj.Up2Date
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\refint\DataAccess.dll
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.pdb
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\DataAccess.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\MyApp (1)\MyApp\DataAccess\obj\Debug\net9.0\ref\DataAccess.dll

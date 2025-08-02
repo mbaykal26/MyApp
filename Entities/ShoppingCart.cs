@@ -1,0 +1,8 @@
+public class ShoppingCart
+{
+    public int Id { get; set; }
+    public int UserId { get; set; }
+    public User? User { get; set; }
+
+    public ICollection<ShoppingCartItem>? Items { get; set; }
+}
